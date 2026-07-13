@@ -144,15 +144,10 @@ Returns the previously saved game state.
 
 ## 📸 Screenshots
 
-> Add screenshots of the application here.
 
-Example:
 
-```
-screenshots/
-    home.png
-    gameplay.png
-```
+<img width="933" height="607" alt="ss" src="https://github.com/user-attachments/assets/7ed79c91-bf25-41d5-b64d-60cc8de92471" />
+
 
 ---
 
@@ -170,7 +165,8 @@ screenshots/
 
 ## 👨‍💻 Authors
 
-Developed as a mini-project for academic purposes.
+**Muhammed Rahil** - [muhammedrahil416](https://github.com/muhammedrahil416)
+
 
 ---
 
